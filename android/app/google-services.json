@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "38255619900",
+    "project_id": "fitness-f5bf2",
+    "storage_bucket": "fitness-f5bf2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:38255619900:android:39a5a394a17358d5813839",
+        "android_client_info": {
+          "package_name": "com.example.fitness_quest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmbdvQfsETlJgfSEZZaydeKteOqGEgBNg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
